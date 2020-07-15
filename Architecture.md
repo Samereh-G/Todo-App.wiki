@@ -11,26 +11,22 @@ The **view** is the user interface, usually consist of HTML/CSS. Can be passed d
 ***
 
 ### Model.js
-
-Takes care of all the functions that are related to the storage.
-Model.js is something on top of the store.js which provides... It does not deal directly with JSON, but you can get a bunch of Todos and modify them. For example, find a particular Todo with a particular ID and change the states of the item.
+Model.js is something on top of the store.js which creates a new Model instance and hooks up the storage. It takes care of all the functions that are related to the storage(create, update, remove, find). It does not deal directly with JSON, but you can get a bunch of Todos and modify them. For example, find a particular Todo with a particular ID and change the states of the item.
 
 ### Store.js
-
-Deals with the database; wherever the database is, a file, localStorage, or SQL.
+Creates a new client-side storage object. Deals with the database; wherever the database is, a file, localStorage, or SQL. In the Todo app, it generates a unique ID for each todo and saves the data into the local storage.
 
 ### Controller.js
-
-When a user enters input or does any kind of action on the interface, the controller file is the first to receive that action and from here it will be decided what should be done then it will read from Model.js.
+It receives the input(action) from a user and decides what needs to be done. If the user wants to add a new item, the event will fire in the controller, or if the user edits an existing todo(toggle completed/not completed), it is the controller that handles all the request flow.
 
 ### View.js
-Simply, everything from the interface is in view.js file. There are a bunch of functions such as removeItem(), setFilter(), etc... that will make changes on the interface.
+The view that abstracts away the browser's DOM completely. There are a bunch of functions such as removeItem(), setFilter(), etc... that will make changes on the interface.
 
 ### Template.js
 The HTML modifications belong to this file. Template.js gives you all HTML templates for each of the actions. For example, if a user adds a new Todo, there will be a new "li" tag added to the element.
 
 ### Helper.js
-Helpers are common functions(those that do not fit in any Model, View, or Controller) that most are used by controller.js and some are used by Model.js.
+Consists of global node lists. There are common functions(those that do not fit in any Model, View, or Controller) that most are used by controller.js and some are used by Model.js.
 
 ### App.js
 Is the core of the application. It finalizes all the changes that have been made.
