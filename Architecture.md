@@ -1,4 +1,7 @@
 ### Model.js
+
+***
+
 Takes care of all the functions that are related to the storage.
 Model.js is something on top of the store.js which provides... It does not deal directly with JSON, but you can get a bunch of Todos and modify them. For example, find a particular Todo with a particular ID and change the states of the item.
 
