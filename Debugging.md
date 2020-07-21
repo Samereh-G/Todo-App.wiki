@@ -8,3 +8,4 @@ There was a risk of creating duplicate Id in the previous way of generating the 
 * Changing the if statement into a ternary (model.js lines 105 to 109)
 * Removing unnecessary logging statement (controller.js lines 165 to 169)
 
+`for (i = 0 ; i < 10; i++)`
