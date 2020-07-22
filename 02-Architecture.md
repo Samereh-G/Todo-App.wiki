@@ -12,12 +12,22 @@ The **view** is the user interface, usually consist of HTML/CSS. Can be passed d
 
 ### Model.js
 Model.js is something on top of the store.js which creates a new Model instance and hooks up the storage. It takes care of all the functions that are related to the storage(create, update, remove, find). It does not deal directly with JSON, but you can get a bunch of Todos and modify them. For example, find a particular Todo with a particular ID and change the states of the item.
+> #### Functions: 
+- **create()** -> creates a new todo model
+- **read()** -> will find the model with an ID
+- **update()** -> Updates a model by giving it an ID, data to update, and a callback to fire when the update is complete
+- **remove()** -> removes a model from storage
+- **removeAll()** -> remove ALL data from storage
+- **getCount()** -> returns a count of all todos
 
 ### Store.js
 Creates a new client-side storage object. Deals with the database; wherever the database is, a file, localStorage, or SQL. In the Todo app, it generates a unique ID for each todo and saves the data into the local storage.
 
 ### Controller.js
 It receives the input(action) from a user and decides what needs to be done. If the user wants to add a new item, the event will fire in the controller, or if the user edits an existing todo(toggle completed/not completed), it is the controller that handles all the request flow.
+> #### Functions:
+- **setView()** -> Loads and initializes the view
+- **showAll()** -> An event to fire on load. Will get all items and display them in the todo-list
 
 ### View.js
 The view that abstracts away the browser's DOM completely. There are a bunch of functions such as removeItem(), setFilter(), etc... that will make changes on the interface.
