@@ -1,4 +1,4 @@
-## MVC
+## MVC (Model, View, Controller)
 
 The Todo app is developed by using **MVC**(Model, View, Controller) as a software design pattern.
 
