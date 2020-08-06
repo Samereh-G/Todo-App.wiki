@@ -8,6 +8,6 @@ The ToDo web application is a simple browser-based ToDo list, built with vanilla
 
 [Wiki Home Page](https://github.com/F-Gholami/Todo-App/wiki)
 
-![](https://github.com/F-Gholami/Todo-App/blob/master/images/To-do-homepage.png)
+
 
 
