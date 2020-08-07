@@ -47,4 +47,4 @@ In order to enhance the ToDo web application with progressive features, the foll
 * Include a manifest.JSON file (to store information about launching the web app from a mobile phone home screen icon)
 * Include a meta tag in the index.html file referring to the theme color.
 * Include a viewport meta tag in the index.html file.
-* Use of indexDB.
+* Use of indexedDB.
