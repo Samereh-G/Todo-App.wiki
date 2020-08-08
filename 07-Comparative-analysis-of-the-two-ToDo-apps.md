@@ -1,4 +1,4 @@
-## Comparative analysis of the two ToDo apps with the competitor ToDo app
+## Comparative analysis of the ToDo app with the competitor ToDo app
 
 Although the competitor ToDo app has more features with respect to the ToDo app, its performance scores are lower than the ToDo apps'.
 
