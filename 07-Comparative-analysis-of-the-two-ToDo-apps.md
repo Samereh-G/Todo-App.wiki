@@ -14,7 +14,7 @@ A full comparative analysis of the tow applications and their cons and prons are
 
 ### Total time to load for each application
 
-**The Competitor ToDo app:**
+**Competitor ToDo app:**
 92 requests,
 1.2 MB transferred,
 3.1 MB resources,
@@ -22,7 +22,7 @@ Finish: 2.07 s,
 DOMContentLoaded: 1.20 s,
 **Load: 1.80 s**
 
-**The ToDo app:**
+**ToDo app:**
 12 requests,
 22.5 kB transferred,
 52.4 kB resources,
