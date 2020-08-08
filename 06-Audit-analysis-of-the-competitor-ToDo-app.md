@@ -26,7 +26,7 @@ Accessibility issues on this web app include contrast ratio issues. This causes 
 
 ![](https://github.com/F-Gholami/Todo-App/blob/master/images/competitor-todo-app-bestpractices.png)
 
-* The web app doesn't use https as it's transfer protocol. This means the web app is vulnerable to Man in the Middle Attacks, whereby hackers can easily intercept data moving between the user's browser and the web app's server.
+* The web app doesn't use https as it's transfer protocol. This means the web app is vulnerable to Man In the Middle Attacks, whereby hackers can easily intercept data moving between the user's browser and the web app's server.
 
 * Javascript libraries with known vulnerabilities are used.
 
