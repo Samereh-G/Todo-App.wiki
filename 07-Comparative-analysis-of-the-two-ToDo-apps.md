@@ -1,9 +1,23 @@
 Although the competitor ToDo app has more features with respect to the ToDo app, yet it is performing very badly. 
+
+* The main reason that causes this is that they use a lot of external libraries. 
+* Another reason that makes the competitor app take more time to load is because of many different script files that it has which mostly are showing ads. 
+* The competitor web app is slow to load, but it allows for data persistence across multiple devices. 
+* It also offers a mobile version of the application that can be downloaded to a mobile device's home screen and launched from there. 
+* Lots of initiators are coming from external services and script files are mostly showing ads which is not a good practice.
+
+The ToDo web application is fast to load and simple to use.
+* It does not use external libraries. 
+* It doesn't persist data beyond the current browser session. This issue could be addressed by hooking the app up to a database on the backend. Alternatively, we could persist data using a service worker script. This way the data could be persisted between sessions and the application could be used offline. once the user reconnects to the internet, indexedDB could be used to update the database in the background.
+* All script files have written within the page and coming from the related index file.
+
+
+ 
 If I were to develop those features into my app 
 
           opportunities to improve my app                       opportunities to improve the competitor app
 
-then add another part saying that if this and this feature were to be return in my app, these are the things that we need to take under consideration:
+then add another part saying that if this and this feature were to be returned in my app, these are the things that we need to take under consideration:
 
 one main reason that the competitor is is performing badly ( you see bad performance result) is because they use a lot of external libraries.
 
@@ -36,9 +50,11 @@ compare tow apps in terms of time and size as well
 
 Comparison............
 
-| Left-aligned | Center-aligned | Right-aligned |
-| :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
-| git diff     | git diff       | git diff      |
+|                    | ToDo app       | Competitor ToDo app  |
+| :---               |     :---:      |        :---:         |
+| Well-performed     | **Yes**        | No                   |
+| Feature-rich       | No             | **Yes**                  |
+| Data persistence   | No             | **Yes**                  |
+| Use of external libraries | **No**             | Yes           |
+
+
