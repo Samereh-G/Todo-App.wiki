@@ -12,7 +12,7 @@ The lighthouse audit performed on the competitor web app revealed relatively low
 
 ![](https://github.com/F-Gholami/Todo-App/blob/master/images/competitor-todo-app-performance.png)
 
-The performance score showed a particularly long time to interact. This result is a bit concerning, as the entire premise of the application is based on user interaction. The web app loads advertisements in iframes. This isn't the best practice. It creates extra calls to the server which slow page loading times. This could be mitigated by lazy loading the iframes or choosing an alternative method to display adds.
+The performance score showed a particularly long time to interact. This result is a bit concerning, as the entire premise of the application is based on user interaction. The web app loads advertisements in iframes which creates extra calls to the server which slows down the page loading time. This could be mitigated by lazy loading the iframes or choosing an alternative method to display adds.
 
 
 ***
