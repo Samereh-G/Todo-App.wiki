@@ -1,20 +1,20 @@
 ## Comparative analysis of the ToDo app with the competitor ToDo app
 
-Although the competitor ToDo app has more features with respect to the ToDo app, its performance scores are lower than the ToDo apps'.
+Although the competitor ToDo app has more features with respect to the ToDo app, its performance scores are lower.
 
-A full comparative analysis of the tow applications and their cons and prons are explained in the following table:
+A full comparative analysis of the two applications and their cons and prons are explained in the following table:
 
 | ToDo app       | Competitor ToDo app  |
 |     :---:      |        :---:          |
-|Does not use external libraries|uses a lot of external libraries|
+|Does not use external libraries|Uses a lot of external libraries|
 |All script files have written within the page and coming from the related index file|Lots of initiators are coming from external services and script files are mostly showing ads|
 |Doesn't persist data beyond the current browser session*|Allows for data persistence across multiple devices| 
-|Does not have a mobile version|Offers a mobile version of the application that can be downloaded to a mobile device|
+|Does not have a mobile version|Offers a mobile version of the application|
 |Low accessibility for disabled and screen readers|Low accessibility for disabled and screen readers|
-|High score for Best Practices, only an error in the log section which is negligible|Low score for Best Practices, does not use http which creates insecurity with hackers|
-|Adding a meta tag to increase the Serch Engin ranking|Adding a meta tag to increase the Serch Engin ranking|
+|High score for Best Practices, only an error in the log section which is negligible|Low score for Best Practices, does not use HTTPS which creates insecurity with hackers|
+|Adding a meta tag to increase the Search Engine ranking|Adding a meta tag to increase the Search Engine ranking|
 
-*This issue could be addressed by hooking the app up to a database on the backend. Alternatively, we could persist data using a service worker script. This way the data could be persisted between sessions and the application could be used offline. once the user reconnects to the internet, indexedDB could be used to update the database in the background|Allows for data persistence across multiple devices
+*This issue could be addressed by hooking the app up to a database on the backend. Alternatively, we could persist data using a service worker script. This way the data could be persisted between sessions and the application could be used offline. once the user reconnects to the internet, indexedDB could be used to update the database in the background. 
 
 
 ***
