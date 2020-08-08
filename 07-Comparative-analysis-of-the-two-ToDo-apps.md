@@ -17,6 +17,8 @@ A full comparative analysis of the tow applications and their cons and prons are
 *This issue could be addressed by hooking the app up to a database on the backend. Alternatively, we could persist data using a service worker script. This way the data could be persisted between sessions and the application could be used offline. once the user reconnects to the internet, indexedDB could be used to update the database in the background|Allows for data persistence across multiple devices
 
 
+***
+
 
 ### Total time to load for each application
 
