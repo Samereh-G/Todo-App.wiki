@@ -4,9 +4,10 @@ The Todo app is developed by using **MVC**(Model, View, Controller) as a softwar
 
 The **model** works with the database. It interacts with data and handles all validations (select, insert, update, delete)
 
+The **view** is the user interface, usually consist of HTML/CSS. Can be passed dynamic values from the controller to it.
+
 The **controller** is a middle man between model and view; getting data from the model and passing it to the view. It receives input (from view, URL) and processes requests (get, post, put, delete)
 
-The **view** is the user interface, usually consist of HTML/CSS. Can be passed dynamic values from the controller to it.
 
 ***
 
@@ -19,6 +20,12 @@ Model.js is something on top of the store.js which creates a new Model instance 
 - **remove()** -> removes a model from storage
 - **removeAll()** -> remove ALL data from storage
 - **getCount()** -> returns a count of all todos
+
+### View.js
+The view that abstracts away the browser's DOM completely. There are a bunch of functions such as **removeItem()**, **setFilter()**, **elementComplete()** etc... that will make changes on the interface.
+> #### Functions:
+- **bind()** -> Takes a todo application event and registers the handler
+- **render()** -> Renders the given command with the options
 
 ### Controller.js
 It receives the input(action) from a user and decides what needs to be done. If the user wants to add a new item, the event will fire in the controller, or if the user edits an existing todo(toggle completed/not completed), it is the controller that handles all the request flow.
@@ -38,13 +45,6 @@ It receives the input(action) from a user and decides what needs to be done. If 
 - **updateCount()** -> Updates the pieces of the page which change depending on the remaining number of todos
 - **filter()** -> Re-filters the todo items, based on the active route
 - **updateFilterState()** -> Simply updates the filter nav's selected states
-
-### View.js
-The view that abstracts away the browser's DOM completely. There are a bunch of functions such as **removeItem()**, **setFilter()**, **elementComplete()** etc... that will make changes on the interface.
-> #### Functions:
-- **bind()** -> Takes a todo application event and registers the handler
-- **render()** -> Renders the given command with the options
-
 
 ### Store.js
 Creates a new client-side storage object. Deals with the database; wherever the database is, a file, localStorage, or SQL. In the Todo app, it generates a unique ID for each todo and saves the data into the local storage.
